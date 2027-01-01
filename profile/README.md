@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tale-project/tale/main/.github/assets/logo-dark.svg">
-  <img alt="Tale" src="https://raw.githubusercontent.com/tale-project/tale/main/.github/assets/logo-light.svg" width="150">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tale-project/tale/main/docs/assets/logo-dark.svg">
+  <img alt="Tale" src="https://raw.githubusercontent.com/tale-project/tale/main/docs/assets/logo-light.svg" width="150">
 </picture>
 
 [English](https://github.com/tale-project/.github/blob/main/profile/README.md) · [Deutsch](https://github.com/tale-project/.github/blob/main/profile/README.de.md) · [Français](https://github.com/tale-project/.github/blob/main/profile/README.fr.md)
@@ -15,7 +15,7 @@ Tale gives teammates and AI agents a shared project workspace. Turn company prob
 
 Use agents to research a question, review documents, prepare reports and marketing materials, or build a website, app, or internal tool. Choose each agent's runtime, model, skills, and tools. Agents work in persistent sandbox workspaces, with concurrency limited by your configured capacity. A manager agent equipped with the required tools can coordinate ready tasks and follow-up work.
 
-[![Tale's project task board groups work by status, from backlog to reviewed results.](https://raw.githubusercontent.com/tale-project/tale/main/.github/assets/readme-gallery-tasks.webp)](https://docs.tale.dev/platform/projects/tasks)
+[![Tale's project task board groups work by status, from backlog to reviewed results.](https://raw.githubusercontent.com/tale-project/tale/main/docs/assets/readme-gallery-tasks.webp)](https://docs.tale.dev/platform/projects/tasks)
 
 The screenshot shows the English interface. Open the task guide to learn how assignment, progress, and review fit together.
 
@@ -32,8 +32,8 @@ Bring your own provider API keys or supported subscriptions. Compatibility, tool
 
 Self-host on your infrastructure or use managed Cloud. Storage placement and model processing are separate choices; include connected services and external tools in your [data residency assessment](https://docs.tale.dev/self-hosted/configuration/data-residency).
 
-Tale's code is MIT-licensed. Community and Enterprise include the same product features; Enterprise adds professional operation and support. See [plans and pricing](https://tale.dev/pricing).
+Tale's code is MIT-licensed. Community and Enterprise include the same product features; Enterprise adds professional operation and support. [Contact us](https://tale.dev/contact) for the current offer.
 
 ## Join the work
 
-Ask questions and share what you build in [Discussions](https://github.com/tale-project/tale/discussions). Report reproducible bugs in [Issues](https://github.com/tale-project/tale/issues), and read the [contribution guide](https://github.com/tale-project/tale/blob/main/.github/CONTRIBUTING.md) before changing the code. Use [private security reporting](https://github.com/tale-project/tale/security) for vulnerabilities.
+Ask questions and share what you build in [Discussions](https://github.com/tale-project/tale/discussions). Report reproducible bugs in [Issues](https://github.com/tale-project/tale/issues), and read the [contribution guide](https://github.com/tale-project/tale/blob/main/CONTRIBUTING.md) before changing the code. Use [private security reporting](https://github.com/tale-project/tale/security) for vulnerabilities.
